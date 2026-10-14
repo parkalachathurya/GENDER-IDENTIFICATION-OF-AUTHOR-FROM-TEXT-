@@ -1,0 +1,1 @@
+Place your permitted, labelled CSV dataset in this folder (for example, dataset.csv). The expected default columns are `text` and `gender`; use command-line options to select different names. Data files are excluded from Git by default to avoid accidentally publishing private or licensed data. Check your dataset licence before sharing it.
