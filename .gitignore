@@ -1,9 +1,16 @@
+
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
 .env
+
+# Generated model files
+models/
+
+# Local datasets
+data/*.csv
 
 # Data and trained models (review licensing before committing)
 data/*.csv
